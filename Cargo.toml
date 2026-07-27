@@ -1,0 +1,19 @@
+[package]
+name = "txlint"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "lint evm transactions before you sign. catches infinite approvals, approvals to eoas, unsafe permits and selector mismatches"
+repository = "https://github.com/tigthor/txlint"
+keywords = ["ethereum", "evm", "security", "calldata", "wallet"]
+categories = ["cryptography::cryptocurrencies"]
+
+[dependencies]
+sha3 = "0.10"
+
+[dev-dependencies]
+hex = "0.4"
+
+[[bin]]
+name = "txlint"
+path = "src/main.rs"
